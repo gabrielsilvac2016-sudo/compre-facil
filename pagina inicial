@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Loja</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 🔸 Cabeçalho -->
+  <header>
+    <div class="container">
+      <img src="img/logo.png" alt="Logo da Loja" class="logo">
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Início</a></li>
+          <li><a href="produtos.html">Produtos</a></li>
+          <li><a href="carrinho.html">Carrinho 🛒</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 🔸 Banner -->
+  <section class="banner">
+    <div class="banner-texto">
+      <h1>Bem-vindo à Minha Loja!</h1>
+      <p>Ofertas incríveis e produtos exclusivos pra você!</p>
+      <a href="produtos.html" class="btn">Ver Produtos</a>
+    </div>
+  </section>
+
+  <!-- 🔸 Produtos em destaque -->
+  <section class="destaques container">
+    <h2>Produtos em Destaque</h2>
+    <div id="produtos-destaque" class="produtos-grid">
+      <!-- Produtos inseridos via JS -->
+    </div>
+  </section>
+
+  <!-- 🔸 Rodapé -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Minha Loja — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/produtos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
